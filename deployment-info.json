@@ -1,0 +1,14 @@
+{
+  "lars_version": "0.0.1",
+  "project_name": "lab-l8-collectible-cards",
+  "description": "Lab L-8: Collectible Card Creator",
+  "deployment_instructions": [
+    {
+      "type": "docker",
+      "docker_image": "node:18",
+      "command": "npm start",
+      "ports": ["5173:5173"],
+      "working_directory": "/app"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lab-l8-collectible-cards",
+  "version": "1.0.0",
+  "description": "Lab L-8: Collectible Card Creator on BSV blockchain",
+  "scripts": {
+    "start": "npm run start --prefix frontend"
+  },
+  "keywords": ["bsv", "blockchain", "collectible cards", "pushdrop"],
+  "author": "Rob",
+  "license": "MIT"
+}
